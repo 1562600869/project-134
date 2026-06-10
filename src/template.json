@@ -1,0 +1,63 @@
+{
+  "device_name": "{{DEVICE_NAME}}",
+  "board_type": "{{BOARD_TYPE}}",
+  "firmware_version": "{{FIRMWARE_VERSION}}",
+  "hardware": {
+    "cpu": {
+      "core_count": "{{CPU_CORES}}",
+      "frequency_mhz": "{{CPU_FREQ}}"
+    },
+    "memory": {
+      "flash_size_kb": "{{FLASH_SIZE}}",
+      "ram_size_kb": "{{RAM_SIZE}}"
+    }
+  },
+  "peripherals": {
+    "uart": [
+      {
+        "id": "UART0",
+        "baud_rate": "{{UART0_BAUD}}",
+        "tx_pin": "{{UART0_TX_PIN}}",
+        "rx_pin": "{{UART0_RX_PIN}}",
+        "enabled": true
+      },
+      {
+        "id": "UART1",
+        "baud_rate": "{{UART1_BAUD}}",
+        "tx_pin": "{{UART1_TX_PIN}}",
+        "rx_pin": "{{UART1_RX_PIN}}",
+        "enabled": "{{UART1_ENABLED}}"
+      }
+    ],
+    "spi": {
+      "id": "SPI0",
+      "clk_pin": "{{SPI_CLK_PIN}}",
+      "mosi_pin": "{{SPI_MOSI_PIN}}",
+      "miso_pin": "{{SPI_MISO_PIN}}",
+      "cs_pin": "{{SPI_CS_PIN}}",
+      "max_speed_mhz": "{{SPI_SPEED}}"
+    },
+    "i2c": {
+      "id": "I2C0",
+      "sda_pin": "{{I2C_SDA_PIN}}",
+      "scl_pin": "{{I2C_SCL_PIN}}",
+      "speed_khz": "{{I2C_SPEED}}"
+    }
+  },
+  "gpio": {
+    "led_pin": "{{LED_PIN}}",
+    "button_pin": "{{BUTTON_PIN}}",
+    "debug_pin": "{{DEBUG_PIN}}"
+  },
+  "power": {
+    "voltage_mv": "{{POWER_VOLTAGE}}",
+    "sleep_mode": "{{SLEEP_MODE}}",
+    "watchdog_timeout_ms": "{{WATCHDOG_TIMEOUT}}"
+  },
+  "network": {
+    "mac_address": "{{MAC_ADDRESS}}",
+    "ip_mode": "{{IP_MODE}}",
+    "mqtt_broker": "{{MQTT_BROKER}}",
+    "mqtt_port": "{{MQTT_PORT}}"
+  }
+}
