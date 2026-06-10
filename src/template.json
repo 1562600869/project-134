@@ -1,0 +1,27 @@
+{
+  "device": {
+    "board": "{{BOARD_NAME}}",
+    "version": "{{BOARD_VERSION}}"
+  },
+  "uart": {
+    "port": "{{UART_PORT}}",
+    "baudrate": {{UART_BAUDRATE}},
+    "data_bits": {{UART_DATA_BITS}},
+    "stop_bits": {{UART_STOP_BITS}},
+    "parity": "{{UART_PARITY}}"
+  },
+  "gpio": {
+    "led_pin": {{GPIO_LED_PIN}},
+    "button_pin": {{GPIO_BUTTON_PIN}},
+    "reset_pin": {{GPIO_RESET_PIN}}
+  },
+  "spi": {
+    "clock_speed": {{SPI_CLOCK_SPEED}},
+    "mode": {{SPI_MODE}}
+  },
+  "network": {
+    "ip": "{{NET_IP}}",
+    "gateway": "{{NET_GATEWAY}}",
+    "netmask": "{{NET_NETMASK}}"
+  }
+}

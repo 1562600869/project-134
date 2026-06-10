@@ -1,0 +1,55 @@
+{
+  "boards": [
+    {
+      "BOARD_NAME": "STM32F103",
+      "BOARD_VERSION": "1.0",
+      "UART_PORT": "/dev/ttyS1",
+      "UART_BAUDRATE": 115200,
+      "UART_DATA_BITS": 8,
+      "UART_STOP_BITS": 1,
+      "UART_PARITY": "none",
+      "GPIO_LED_PIN": 13,
+      "GPIO_BUTTON_PIN": 2,
+      "GPIO_RESET_PIN": 7,
+      "SPI_CLOCK_SPEED": 1000000,
+      "SPI_MODE": 0,
+      "NET_IP": "192.168.1.101",
+      "NET_GATEWAY": "192.168.1.1",
+      "NET_NETMASK": "255.255.255.0"
+    },
+    {
+      "BOARD_NAME": "ESP32-WROOM",
+      "BOARD_VERSION": "2.1",
+      "UART_PORT": "/dev/ttyUSB0",
+      "UART_BAUDRATE": 921600,
+      "UART_DATA_BITS": 8,
+      "UART_STOP_BITS": 1,
+      "UART_PARITY": "none",
+      "GPIO_LED_PIN": 2,
+      "GPIO_BUTTON_PIN": 0,
+      "GPIO_RESET_PIN": 15,
+      "SPI_CLOCK_SPEED": 4000000,
+      "SPI_MODE": 1,
+      "NET_IP": "192.168.1.102",
+      "NET_GATEWAY": "192.168.1.1",
+      "NET_NETMASK": "255.255.255.0"
+    },
+    {
+      "BOARD_NAME": "RPi-Pico-W",
+      "BOARD_VERSION": "1.2",
+      "UART_PORT": "/dev/ttyACM0",
+      "UART_BAUDRATE": 9600,
+      "UART_DATA_BITS": 8,
+      "UART_STOP_BITS": 2,
+      "UART_PARITY": "even",
+      "GPIO_LED_PIN": 25,
+      "GPIO_BUTTON_PIN": 14,
+      "GPIO_RESET_PIN": 22,
+      "SPI_CLOCK_SPEED": 500000,
+      "SPI_MODE": 3,
+      "NET_IP": "10.0.0.50",
+      "NET_GATEWAY": "10.0.0.1",
+      "NET_NETMASK": "255.255.255.0"
+    }
+  ]
+}
